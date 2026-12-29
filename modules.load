@@ -59,6 +59,7 @@ mmi_sys_temp.ko
 cw2217b_fg_mmi.ko
 sm5602_fg_mmi.ko
 tcpc_class.ko
+tcpc_rt1711h.ko
 tcpc_sgm7220.ko
 adapter_class.ko
 rt_pd_manager.ko
